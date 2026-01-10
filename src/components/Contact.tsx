@@ -35,7 +35,11 @@ const Contact = () => {
   return (
     <section id="contact" className="py-20 px-4 bg-secondary/20 relative">
       <div className="container mx-auto" ref={ref}>
-        <div className={`text-center mb-12 transition-all duration-700 ${isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}>
+        <div
+          className={`text-center mb-12 transition-all duration-700 ${
+            isVisible ? "animate-fade-in-up" : "opacity-0"
+          }`}
+        >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Get In <span className="text-accent">Touch</span>
           </h2>
@@ -44,12 +48,17 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className={`max-w-4xl mx-auto transition-all duration-700 delay-100 ${isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}>
+        <div
+          className={`max-w-4xl mx-auto transition-all duration-700 delay-100 ${
+            isVisible ? "animate-fade-in-up" : "opacity-0"
+          }`}
+        >
           <Card className="p-8 bg-card border-border hover-lift">
             <div className="text-center mb-8">
               <p className="text-lg text-foreground/90">
-                I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. 
-                Feel free to reach out through any of the platforms below!
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities to be part of your visions. Feel free to reach out
+                through any of the platforms below!
               </p>
             </div>
 
@@ -68,8 +77,12 @@ const Contact = () => {
                         {method.icon}
                       </div>
                       <div>
-                        <h3 className="font-semibold mb-1 group-hover:text-primary transition-colors">{method.label}</h3>
-                        <p className="text-muted-foreground text-sm">{method.value}</p>
+                        <h3 className="font-semibold mb-1 group-hover:text-primary transition-colors">
+                          {method.label}
+                        </h3>
+                        <p className="text-muted-foreground text-sm">
+                          {method.value}
+                        </p>
                       </div>
                     </div>
                   </Card>
@@ -80,7 +93,9 @@ const Contact = () => {
             <div className="text-center mt-8">
               <Button
                 className="bg-primary hover:bg-primary/90 text-primary-foreground hover:scale-105 transition-transform animate-glow"
-                onClick={() => window.location.href = "mailto:vedant.rajhans23@gmail.com"}
+                onClick={() =>
+                  (window.location.href = "mailto:vedant.rajhans23@gmail.com")
+                }
               >
                 <Mail className="w-4 h-4 mr-2" />
                 Send an Email
